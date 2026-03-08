@@ -1,0 +1,22 @@
+{
+  "favorites": [],
+  "history": [],
+  "customMangas": [],
+  "payments": [
+    {
+      "id": "pay-1772943892915",
+      "name": "Cristian Angel Vidal",
+      "alias": "manga.nite.LEMON",
+      "cvu": "CVU: 0000168300000002246660"
+    }
+  ],
+  "giftCodes": [],
+  "forum": [],
+  "userOverrides": {
+    "1": {
+      "isPremium": true,
+      "premiumUntil": "2026-04-08T04:36:00.046Z",
+      "autoRenew": true
+    }
+  }
+}
